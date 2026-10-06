@@ -1,4 +1,4 @@
-
+{
   "scenes": [
     {
       "id": "fumee",
@@ -7,12 +7,7 @@
       "title": "Fumée détectée !",
       "desc": "Détecteur de fumée",
       "subDesc": "Vérifie immédiatement la maison",
-      "themeColors": [
-        "#ef4444",
-        "#dc2626",
-        "#b91c1c",
-        "#991b1b"
-      ],
+      "themeColors": ["#ef4444", "#dc2626", "#b91c1c", "#991b1b"],
       "beamColor": "rgba(239, 68, 68, 0.8)",
       "dividerColor": "rgba(239, 68, 68, 0.8)",
       "dotColor": "bg-red-400",
@@ -25,12 +20,7 @@
       "title": "Fuite d'eau – gamelle",
       "desc": "Capteur de fuite",
       "subDesc": "De l'eau a été détectée près de la gamelle",
-      "themeColors": [
-        "#06b6d4",
-        "#0891b2",
-        "#0e7490",
-        "#155e75"
-      ],
+      "themeColors": ["#06b6d4", "#0891b2", "#0e7490", "#155e75"],
       "beamColor": "rgba(6, 182, 212, 0.8)",
       "dividerColor": "rgba(6, 182, 212, 0.8)",
       "dotColor": "bg-cyan-400",
@@ -43,12 +33,7 @@
       "title": "Porte d'entrée ouverte",
       "desc": "Ouverte depuis plus de 5 minutes",
       "subDesc": "Pense à la refermer",
-      "themeColors": [
-        "#fcd34d",
-        "#fbbf24",
-        "#f59e0b",
-        "#d97706"
-      ],
+      "themeColors": ["#fcd34d", "#fbbf24", "#f59e0b", "#d97706"],
       "beamColor": "rgba(252, 211, 77, 0.8)",
       "dividerColor": "rgba(252, 211, 77, 0.8)",
       "dotColor": "bg-amber-400",
@@ -61,12 +46,7 @@
       "title": "Fontaine presque vide",
       "desc": "Fontaine à eau des animaux",
       "subDesc": "Remplis-la pour Django",
-      "themeColors": [
-        "#93c5fd",
-        "#60a5fa",
-        "#3b82f6",
-        "#2563eb"
-      ],
+      "themeColors": ["#93c5fd", "#60a5fa", "#3b82f6", "#2563eb"],
       "beamColor": "rgba(147, 197, 253, 0.8)",
       "dividerColor": "rgba(147, 197, 253, 0.8)",
       "dotColor": "bg-blue-400",
@@ -79,12 +59,7 @@
       "title": "Scooter chargé",
       "desc": "Prise extérieure coupée",
       "subDesc": "Batterie pleine, prêt pour la tournée",
-      "themeColors": [
-        "#fde047",
-        "#facc15",
-        "#eab308",
-        "#ca8a04"
-      ],
+      "themeColors": ["#fde047", "#facc15", "#eab308", "#ca8a04"],
       "beamColor": "rgba(253, 224, 71, 0.8)",
       "dividerColor": "rgba(253, 224, 71, 0.8)",
       "dotColor": "bg-yellow-400",
@@ -97,12 +72,7 @@
       "title": "Bienvenue Kévin",
       "desc": "Bon retour à la maison",
       "subDesc": "Repose-toi bien",
-      "themeColors": [
-        "#86efac",
-        "#4ade80",
-        "#22c55e",
-        "#16a34a"
-      ],
+      "themeColors": ["#86efac", "#4ade80", "#22c55e", "#16a34a"],
       "beamColor": "rgba(134, 239, 172, 0.8)",
       "dividerColor": "rgba(134, 239, 172, 0.8)",
       "dotColor": "bg-green-400",
@@ -115,12 +85,7 @@
       "title": "Charlène est rentrée",
       "desc": "Arrivée à la maison",
       "subDesc": "",
-      "themeColors": [
-        "#f9a8d4",
-        "#f472b6",
-        "#ec4899",
-        "#db2777"
-      ],
+      "themeColors": ["#f9a8d4", "#f472b6", "#ec4899", "#db2777"],
       "beamColor": "rgba(249, 168, 212, 0.8)",
       "dividerColor": "rgba(249, 168, 212, 0.8)",
       "dotColor": "bg-pink-400",
@@ -133,15 +98,11 @@
       "title": "Django est sorti !",
       "desc": "Collier Tractive",
       "subDesc": "Django n'est plus à la maison",
-      "themeColors": [
-        "#d97706",
-        "#b45309",
-        "#92400e",
-        "#78350f"
-      ],
+      "themeColors": ["#d97706", "#b45309", "#92400e", "#78350f"],
       "beamColor": "rgba(217, 119, 6, 0.8)",
       "dividerColor": "rgba(217, 119, 6, 0.8)",
       "dotColor": "bg-amber-400",
       "animation": "pulse 1.5s infinite"
     }
   ]
+}
