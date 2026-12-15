@@ -1,0 +1,26 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  json:
+    name: JSON des scènes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier le fichier et les identifiants
+        run: |
+          python3 - <<'PY'
+          import json
+          scenes = json.load(open("scenes_ava.json", encoding="utf-8"))["scenes"]
+          required = {"id", "icon", "title", "themeColors", "animation"}
+          ids = [s["id"] for s in scenes]
+          assert len(ids) == len(set(ids)), "Identifiants de scène en double"
+          for s in scenes:
+              missing = required - s.keys()
+              assert not missing, f"{s.get('id')}: champs manquants {missing}"
+          print(f"OK : {len(scenes)} scènes")
+          PY
