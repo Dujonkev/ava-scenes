@@ -1,0 +1,77 @@
+<h1 align="center">🔔 Ava Scenes</h1>
+
+<p align="center">
+  <b>Mes scènes de notification personnalisées, en français, pour l'appli Ava Pro.</b><br>
+  Alertes plein écran colorées et animées sur les tablettes reliées à Home Assistant.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/scènes-8-41BDF5" alt="8 scènes">
+  <img src="https://img.shields.io/badge/langue-français-blue" alt="En français">
+  <a href="https://github.com/knoop7/Ava-Pro"><img src="https://img.shields.io/badge/pour-Ava%20Pro-8A2BE2" alt="Pour Ava Pro"></a>
+</p>
+
+[Ava Pro](https://github.com/knoop7/Ava-Pro) est une appli Android qui se connecte à Home Assistant (via l'API ESPHome) et affiche des notifications en plein écran. Ce dépôt contient le fichier [`scenes_ava.json`](scenes_ava.json) avec mes propres scènes, traduites en français et adaptées à ma maison.
+
+## 📋 Scènes disponibles
+
+| Identifiant | Titre | Texte | Animation |
+|---|---|---|---|
+| `fumee` | Fumée détectée ! | Détecteur de fumée — Vérifie immédiatement la maison | `pulse` |
+| `fuite_gamelle` | Fuite d'eau – gamelle | Capteur de fuite — De l'eau a été détectée près de la gamelle | `pulse` |
+| `porte_ouverte` | Porte d'entrée ouverte | Ouverte depuis plus de 5 minutes — Pense à la refermer | `bell-ring` |
+| `fontaine_vide` | Fontaine presque vide | Fontaine à eau des animaux — Remplis-la pour Django | `pulse` |
+| `scooter_charge` | Scooter chargé | Prise extérieure coupée — Batterie pleine, prêt pour la tournée | aucune |
+| `bienvenue_kevin` | Bienvenue Kévin | Bon retour à la maison — Repose-toi bien | aucune |
+| `charlene_arrive` | Charlène est rentrée | Arrivée à la maison | `pulse` |
+| `django_sorti` | Django est sorti ! | Collier Tractive — Django n'est plus à la maison | `pulse` |
+
+## 📥 Utilisation
+
+Le fichier brut est accessible à cette adresse :
+
+```
+https://raw.githubusercontent.com/Dujonkev/ava-scenes/main/scenes_ava.json
+```
+
+Charge-le dans les scènes de notification d'Ava Pro, puis déclenche une scène par son **identifiant** depuis une automatisation Home Assistant.
+
+## 🎨 Format d'une scène
+
+Chaque scène est un objet de la liste `scenes` :
+
+```json
+{
+  "id": "fumee",
+  "icon": "fa-fire",
+  "iconColor": "text-red-300",
+  "title": "Fumée détectée !",
+  "desc": "Détecteur de fumée",
+  "subDesc": "Vérifie immédiatement la maison",
+  "themeColors": [
+    "#ef4444",
+    "#dc2626",
+    "#b91c1c",
+    "#991b1b"
+  ],
+  "beamColor": "rgba(239, 68, 68, 0.8)",
+  "dividerColor": "rgba(239, 68, 68, 0.8)",
+  "dotColor": "bg-red-400",
+  "animation": "pulse 0.8s infinite"
+}
+```
+
+| Champ | Rôle |
+|---|---|
+| `id` | Identifiant unique, utilisé pour déclencher la scène |
+| `icon`, `iconColor` | Icône Font Awesome (`fa-…`) et sa couleur (classe Tailwind) |
+| `title`, `desc`, `subDesc` | Titre, texte principal et texte secondaire |
+| `themeColors` | Quatre couleurs du dégradé de fond, de la plus claire à la plus foncée |
+| `beamColor`, `dividerColor`, `dotColor` | Couleurs du faisceau, du séparateur et du point animé |
+| `animation` | Animation CSS de l'icône (`pulse`, `bell-ring`…), vide pour aucune |
+
+Pour ajouter une scène, copie un bloc existant, change l'`id` et les textes, puis vérifie que le fichier reste un JSON valide.
+
+## 📄 À propos
+
+Scènes personnelles, partagées à titre d'exemple. Ava Pro est un projet de [knoop7](https://github.com/knoop7/Ava-Pro), sans lien avec ce dépôt.
