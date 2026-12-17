@@ -42,15 +42,37 @@
 | `quelquun_dehors` | Quelqu'un dehors | Caméra extérieure — Une personne a été détectée | `pulse` |
 | `filtre_fontaine` | Filtre de la fontaine à changer | Fontaine à eau des animaux — Le filtre arrive en fin de vie | aucune |
 
-## 📥 Utilisation
+## 📥 Installation dans Ava Pro
 
-Le fichier brut est accessible à cette adresse :
+1. Dans Ava Pro : **Paramètres → Extensions → Scènes de notification → Paramètres généraux**.
+2. Touche **« JSON de scène personnalisée »** et colle l'adresse :
 
+   ```
+   https://raw.githubusercontent.com/Dujonkev/ava-scenes/main/scenes_ava.json
+   ```
+
+3. Appuie sur **OK** : la ligne doit afficher **« 24 scènes chargées »**.
+4. Dans Home Assistant, **recharge l'appareil Ava** (Paramètres → Appareils et services → ESPHome → ⋮ → Recharger) pour que la liste déroulante des scènes se mette à jour.
+
+> ⚠️ Ne touche pas à **« Config de scène personnalisée »** juste en dessous : son tutoriel remet l'adresse des scènes d'exemple de l'auteur d'Ava.
+
+### Mettre à jour après une modification du fichier
+
+Ava garde le fichier **en cache**. Après avoir ajouté ou modifié des scènes, change légèrement l'adresse pour le forcer à le retélécharger, par exemple en ajoutant `?v=2` (puis `?v=3`…) à la fin, puis recharge l'appareil dans Home Assistant.
+
+## 🏠 Déclencher une scène depuis Home Assistant
+
+Ava ajoute le préfixe **`Custom: `** au **titre** de chaque scène dans la liste déroulante `select.…_notification_scene`. Pour afficher « Django est sorti ! » :
+
+```yaml
+action: select.select_option
+target:
+  entity_id: select.ma_tablette_notification_scene
+data:
+  option: "Custom: Django est sorti !"
 ```
-https://raw.githubusercontent.com/Dujonkev/ava-scenes/main/scenes_ava.json
-```
 
-Charge-le dans les scènes de notification d'Ava Pro, puis déclenche une scène par son **identifiant** depuis une automatisation Home Assistant.
+Pour pouvoir rejouer deux fois la même scène, repasse d'abord la liste sur `idle`. Un exemple d'automatisation complète (plusieurs alertes, remise à `idle`, et repli sur une scène intégrée d'Ava si la scène perso n'est pas chargée) est dans [`exemples/automatisation.yaml`](exemples/automatisation.yaml).
 
 ## 🎨 Format d'une scène
 

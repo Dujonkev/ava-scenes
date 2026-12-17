@@ -1,0 +1,51 @@
+# Exemple d'automatisation Home Assistant pour les scènes Ava Scenes.
+# Remplace les entités par les tiennes. L'identifiant de chaque déclencheur
+# est l'option à afficher : « Custom: » + titre de la scène.
+alias: "🔔 Ava - Scènes de notification"
+mode: queued
+max: 10
+triggers:
+  - trigger: state
+    entity_id: binary_sensor.detecteur_de_fumee
+    to: "on"
+    id: "Custom: Fumée détectée !"
+  - trigger: state
+    entity_id: binary_sensor.porte_entree
+    to: "on"
+    for: { minutes: 5 }
+    id: "Custom: Porte d'entrée ouverte"
+  - trigger: state
+    entity_id: person.django
+    from: home
+    for: { minutes: 2 }
+    id: "Custom: Django est sorti !"
+  - trigger: time
+    at: "07:30:00"
+    id: "Custom: Bonjour !"
+  - trigger: time
+    at: "23:00:00"
+    id: "Custom: Bonne nuit"
+actions:
+  # Remise à idle pour pouvoir rejouer la même scène
+  - action: select.select_option
+    target:
+      entity_id: select.ma_tablette_notification_scene
+    data:
+      option: idle
+  - delay: { seconds: 1 }
+  # Scène perso si elle est chargée, sinon une scène intégrée d'Ava
+  - variables:
+      repli:
+        "Custom: Fumée détectée !": smoke alarm
+        "Custom: Porte d'entrée ouverte": Doors and windows are open
+        "Custom: Django est sorti !": pet activities
+        "Custom: Bonjour !": Good morning, new day
+        "Custom: Bonne nuit": Good night and sweet dreams
+  - action: select.select_option
+    target:
+      entity_id: select.ma_tablette_notification_scene
+    data:
+      option: >-
+        {{ trigger.id
+           if trigger.id in (state_attr('select.ma_tablette_notification_scene', 'options') or [])
+           else repli.get(trigger.id, trigger.id) }}
