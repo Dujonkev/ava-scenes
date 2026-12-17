@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/scènes-8-41BDF5" alt="8 scènes">
+  <img src="https://img.shields.io/badge/scènes-16-41BDF5" alt="16 scènes">
   <img src="https://img.shields.io/badge/langue-français-blue" alt="En français">
   <a href="https://github.com/knoop7/Ava-Pro"><img src="https://img.shields.io/badge/pour-Ava%20Pro-8A2BE2" alt="Pour Ava Pro"></a>
 </p>
@@ -25,6 +25,14 @@
 | `bienvenue_kevin` | Bienvenue Kévin | Bon retour à la maison — Repose-toi bien | aucune |
 | `charlene_arrive` | Charlène est rentrée | Arrivée à la maison | `pulse` |
 | `django_sorti` | Django est sorti ! | Collier Tractive — Django n'est plus à la maison | `pulse` |
+| `interphone` | On sonne à l'interphone | Interphone Comelit — Photo et vidéo envoyées sur le téléphone | `bell-ring` |
+| `vigilance_meteo` | Vigilance météo | Météo-France – Alpes-Maritimes — Vigilance orange ou rouge en cours | `pulse` |
+| `feu_foret` | Feu de forêt dans le 06 | Incendie actif dans le département — Ferme les fenêtres et suis les consignes | `pulse` |
+| `air_pollue` | Air pollué | Qualité de l'air dégradée — Évite d'aérer pour le moment | `pulse` |
+| `chaleur_salon` | Il fait chaud au salon | Plus de 28 °C depuis 10 minutes — Pense à aérer ou à mettre la clim | `pulse` |
+| `capteur_hors_ligne` | Capteur hors ligne | Un capteur ne répond plus — Vérifie sa pile ou sa connexion | aucune |
+| `bonjour` | Bonjour ! | Belle journée à toi — N'oublie pas de nourrir Django | aucune |
+| `bonne_nuit` | Bonne nuit | La maison passe en mode nuit — Pense à fermer la porte et brancher le scooter | `pulse` |
 
 ## 📥 Utilisation
 

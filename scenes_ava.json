@@ -7,7 +7,12 @@
       "title": "Fumée détectée !",
       "desc": "Détecteur de fumée",
       "subDesc": "Vérifie immédiatement la maison",
-      "themeColors": ["#ef4444", "#dc2626", "#b91c1c", "#991b1b"],
+      "themeColors": [
+        "#ef4444",
+        "#dc2626",
+        "#b91c1c",
+        "#991b1b"
+      ],
       "beamColor": "rgba(239, 68, 68, 0.8)",
       "dividerColor": "rgba(239, 68, 68, 0.8)",
       "dotColor": "bg-red-400",
@@ -20,7 +25,12 @@
       "title": "Fuite d'eau – gamelle",
       "desc": "Capteur de fuite",
       "subDesc": "De l'eau a été détectée près de la gamelle",
-      "themeColors": ["#06b6d4", "#0891b2", "#0e7490", "#155e75"],
+      "themeColors": [
+        "#06b6d4",
+        "#0891b2",
+        "#0e7490",
+        "#155e75"
+      ],
       "beamColor": "rgba(6, 182, 212, 0.8)",
       "dividerColor": "rgba(6, 182, 212, 0.8)",
       "dotColor": "bg-cyan-400",
@@ -33,7 +43,12 @@
       "title": "Porte d'entrée ouverte",
       "desc": "Ouverte depuis plus de 5 minutes",
       "subDesc": "Pense à la refermer",
-      "themeColors": ["#fcd34d", "#fbbf24", "#f59e0b", "#d97706"],
+      "themeColors": [
+        "#fcd34d",
+        "#fbbf24",
+        "#f59e0b",
+        "#d97706"
+      ],
       "beamColor": "rgba(252, 211, 77, 0.8)",
       "dividerColor": "rgba(252, 211, 77, 0.8)",
       "dotColor": "bg-amber-400",
@@ -46,7 +61,12 @@
       "title": "Fontaine presque vide",
       "desc": "Fontaine à eau des animaux",
       "subDesc": "Remplis-la pour Django",
-      "themeColors": ["#93c5fd", "#60a5fa", "#3b82f6", "#2563eb"],
+      "themeColors": [
+        "#93c5fd",
+        "#60a5fa",
+        "#3b82f6",
+        "#2563eb"
+      ],
       "beamColor": "rgba(147, 197, 253, 0.8)",
       "dividerColor": "rgba(147, 197, 253, 0.8)",
       "dotColor": "bg-blue-400",
@@ -59,7 +79,12 @@
       "title": "Scooter chargé",
       "desc": "Prise extérieure coupée",
       "subDesc": "Batterie pleine, prêt pour la tournée",
-      "themeColors": ["#fde047", "#facc15", "#eab308", "#ca8a04"],
+      "themeColors": [
+        "#fde047",
+        "#facc15",
+        "#eab308",
+        "#ca8a04"
+      ],
       "beamColor": "rgba(253, 224, 71, 0.8)",
       "dividerColor": "rgba(253, 224, 71, 0.8)",
       "dotColor": "bg-yellow-400",
@@ -72,7 +97,12 @@
       "title": "Bienvenue Kévin",
       "desc": "Bon retour à la maison",
       "subDesc": "Repose-toi bien",
-      "themeColors": ["#86efac", "#4ade80", "#22c55e", "#16a34a"],
+      "themeColors": [
+        "#86efac",
+        "#4ade80",
+        "#22c55e",
+        "#16a34a"
+      ],
       "beamColor": "rgba(134, 239, 172, 0.8)",
       "dividerColor": "rgba(134, 239, 172, 0.8)",
       "dotColor": "bg-green-400",
@@ -85,7 +115,12 @@
       "title": "Charlène est rentrée",
       "desc": "Arrivée à la maison",
       "subDesc": "",
-      "themeColors": ["#f9a8d4", "#f472b6", "#ec4899", "#db2777"],
+      "themeColors": [
+        "#f9a8d4",
+        "#f472b6",
+        "#ec4899",
+        "#db2777"
+      ],
       "beamColor": "rgba(249, 168, 212, 0.8)",
       "dividerColor": "rgba(249, 168, 212, 0.8)",
       "dotColor": "bg-pink-400",
@@ -98,11 +133,160 @@
       "title": "Django est sorti !",
       "desc": "Collier Tractive",
       "subDesc": "Django n'est plus à la maison",
-      "themeColors": ["#d97706", "#b45309", "#92400e", "#78350f"],
+      "themeColors": [
+        "#d97706",
+        "#b45309",
+        "#92400e",
+        "#78350f"
+      ],
       "beamColor": "rgba(217, 119, 6, 0.8)",
       "dividerColor": "rgba(217, 119, 6, 0.8)",
       "dotColor": "bg-amber-400",
       "animation": "pulse 1.5s infinite"
+    },
+    {
+      "id": "interphone",
+      "icon": "fa-bell",
+      "iconColor": "text-amber-300",
+      "title": "On sonne à l'interphone",
+      "desc": "Interphone Comelit",
+      "subDesc": "Photo et vidéo envoyées sur le téléphone",
+      "themeColors": [
+        "#fbbf24",
+        "#f59e0b",
+        "#d97706",
+        "#b45309"
+      ],
+      "beamColor": "rgba(251, 191, 36, 0.8)",
+      "dividerColor": "rgba(251, 191, 36, 0.8)",
+      "dotColor": "bg-amber-400",
+      "animation": "bell-ring 1s ease-in-out infinite"
+    },
+    {
+      "id": "vigilance_meteo",
+      "icon": "fa-cloud-bolt",
+      "iconColor": "text-orange-300",
+      "title": "Vigilance météo",
+      "desc": "Météo-France – Alpes-Maritimes",
+      "subDesc": "Vigilance orange ou rouge en cours",
+      "themeColors": [
+        "#fb923c",
+        "#f97316",
+        "#ea580c",
+        "#c2410c"
+      ],
+      "beamColor": "rgba(251, 146, 60, 0.8)",
+      "dividerColor": "rgba(251, 146, 60, 0.8)",
+      "dotColor": "bg-orange-400",
+      "animation": "pulse 1s infinite"
+    },
+    {
+      "id": "feu_foret",
+      "icon": "fa-fire-flame-curved",
+      "iconColor": "text-red-300",
+      "title": "Feu de forêt dans le 06",
+      "desc": "Incendie actif dans le département",
+      "subDesc": "Ferme les fenêtres et suis les consignes",
+      "themeColors": [
+        "#f87171",
+        "#ef4444",
+        "#dc2626",
+        "#991b1b"
+      ],
+      "beamColor": "rgba(248, 113, 113, 0.8)",
+      "dividerColor": "rgba(248, 113, 113, 0.8)",
+      "dotColor": "bg-red-400",
+      "animation": "pulse 0.8s infinite"
+    },
+    {
+      "id": "air_pollue",
+      "icon": "fa-smog",
+      "iconColor": "text-lime-300",
+      "title": "Air pollué",
+      "desc": "Qualité de l'air dégradée",
+      "subDesc": "Évite d'aérer pour le moment",
+      "themeColors": [
+        "#a3e635",
+        "#84cc16",
+        "#65a30d",
+        "#4d7c0f"
+      ],
+      "beamColor": "rgba(163, 230, 53, 0.8)",
+      "dividerColor": "rgba(163, 230, 53, 0.8)",
+      "dotColor": "bg-lime-400",
+      "animation": "pulse 3s infinite"
+    },
+    {
+      "id": "chaleur_salon",
+      "icon": "fa-temperature-high",
+      "iconColor": "text-orange-300",
+      "title": "Il fait chaud au salon",
+      "desc": "Plus de 28 °C depuis 10 minutes",
+      "subDesc": "Pense à aérer ou à mettre la clim",
+      "themeColors": [
+        "#fdba74",
+        "#fb923c",
+        "#f97316",
+        "#ea580c"
+      ],
+      "beamColor": "rgba(253, 186, 116, 0.8)",
+      "dividerColor": "rgba(253, 186, 116, 0.8)",
+      "dotColor": "bg-orange-400",
+      "animation": "pulse 2s infinite"
+    },
+    {
+      "id": "capteur_hors_ligne",
+      "icon": "fa-plug-circle-xmark",
+      "iconColor": "text-slate-300",
+      "title": "Capteur hors ligne",
+      "desc": "Un capteur ne répond plus",
+      "subDesc": "Vérifie sa pile ou sa connexion",
+      "themeColors": [
+        "#94a3b8",
+        "#64748b",
+        "#475569",
+        "#334155"
+      ],
+      "beamColor": "rgba(148, 163, 184, 0.8)",
+      "dividerColor": "rgba(148, 163, 184, 0.8)",
+      "dotColor": "bg-slate-400",
+      "animation": ""
+    },
+    {
+      "id": "bonjour",
+      "icon": "fa-sun",
+      "iconColor": "text-yellow-200",
+      "title": "Bonjour !",
+      "desc": "Belle journée à toi",
+      "subDesc": "N'oublie pas de nourrir Django",
+      "themeColors": [
+        "#fef08a",
+        "#fde047",
+        "#facc15",
+        "#eab308"
+      ],
+      "beamColor": "rgba(254, 240, 138, 0.8)",
+      "dividerColor": "rgba(254, 240, 138, 0.8)",
+      "dotColor": "bg-yellow-300",
+      "animation": ""
+    },
+    {
+      "id": "bonne_nuit",
+      "icon": "fa-moon",
+      "iconColor": "text-indigo-200",
+      "title": "Bonne nuit",
+      "desc": "La maison passe en mode nuit",
+      "subDesc": "Pense à fermer la porte et brancher le scooter",
+      "themeColors": [
+        "#a5b4fc",
+        "#818cf8",
+        "#6366f1",
+        "#4338ca"
+      ],
+      "beamColor": "rgba(165, 180, 252, 0.8)",
+      "dividerColor": "rgba(165, 180, 252, 0.8)",
+      "dotColor": "bg-indigo-400",
+      "animation": "pulse 4s infinite"
     }
   ]
 }
