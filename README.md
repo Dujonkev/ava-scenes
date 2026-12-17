@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/scènes-16-41BDF5" alt="16 scènes">
+  <img src="https://img.shields.io/badge/scènes-24-41BDF5" alt="24 scènes">
   <img src="https://img.shields.io/badge/langue-français-blue" alt="En français">
   <a href="https://github.com/knoop7/Ava-Pro"><img src="https://img.shields.io/badge/pour-Ava%20Pro-8A2BE2" alt="Pour Ava Pro"></a>
 </p>
@@ -33,6 +33,14 @@
 | `capteur_hors_ligne` | Capteur hors ligne | Un capteur ne répond plus — Vérifie sa pile ou sa connexion | aucune |
 | `bonjour` | Bonjour ! | Belle journée à toi — N'oublie pas de nourrir Django | aucune |
 | `bonne_nuit` | Bonne nuit | La maison passe en mode nuit — Pense à fermer la porte et brancher le scooter | `pulse` |
+| `croquettes_basses` | Croquettes presque vides | Distributeur de croquettes — Recharge-le pour Django | `pulse` |
+| `collier_batterie` | Collier de Django à recharger | Batterie du traceur Tractive faible — Mets-le en charge ce soir | `pulse` |
+| `tournee_debut` | Bonne tournée ! | Tournée de livraison démarrée — Sois prudent sur la route | aucune |
+| `tournee_fin` | Tournée terminée | Bravo pour ta tournée — Le résumé est dans Ma tournée | aucune |
+| `dernier_bus` | Dernier bus dans 15 min | Palm Bus – arrêt Blanchisserie — Pars maintenant si tu dois le prendre | `bell-ring` |
+| `pluie` | Pluie dans 15 minutes | Météo-France – Cannes — Rentre le linge et prends un parapluie | `pulse` |
+| `quelquun_dehors` | Quelqu'un dehors | Caméra extérieure — Une personne a été détectée | `pulse` |
+| `filtre_fontaine` | Filtre de la fontaine à changer | Fontaine à eau des animaux — Le filtre arrive en fin de vie | aucune |
 
 ## 📥 Utilisation
 

@@ -287,6 +287,150 @@
       "dividerColor": "rgba(165, 180, 252, 0.8)",
       "dotColor": "bg-indigo-400",
       "animation": "pulse 4s infinite"
+    },
+    {
+      "id": "croquettes_basses",
+      "icon": "fa-bowl-food",
+      "iconColor": "text-amber-200",
+      "title": "Croquettes presque vides",
+      "desc": "Distributeur de croquettes",
+      "subDesc": "Recharge-le pour Django",
+      "themeColors": [
+        "#fcd34d",
+        "#f59e0b",
+        "#d97706",
+        "#92400e"
+      ],
+      "beamColor": "rgba(252, 211, 77, 0.8)",
+      "dividerColor": "rgba(252, 211, 77, 0.8)",
+      "dotColor": "bg-amber-400",
+      "animation": "pulse 2s infinite"
+    },
+    {
+      "id": "collier_batterie",
+      "icon": "fa-battery-quarter",
+      "iconColor": "text-red-300",
+      "title": "Collier de Django à recharger",
+      "desc": "Batterie du traceur Tractive faible",
+      "subDesc": "Mets-le en charge ce soir",
+      "themeColors": [
+        "#fca5a5",
+        "#f87171",
+        "#ef4444",
+        "#b91c1c"
+      ],
+      "beamColor": "rgba(252, 165, 165, 0.8)",
+      "dividerColor": "rgba(252, 165, 165, 0.8)",
+      "dotColor": "bg-red-400",
+      "animation": "pulse 1.5s infinite"
+    },
+    {
+      "id": "tournee_debut",
+      "icon": "fa-motorcycle",
+      "iconColor": "text-emerald-300",
+      "title": "Bonne tournée !",
+      "desc": "Tournée de livraison démarrée",
+      "subDesc": "Sois prudent sur la route",
+      "themeColors": [
+        "#6ee7b7",
+        "#34d399",
+        "#10b981",
+        "#047857"
+      ],
+      "beamColor": "rgba(110, 231, 183, 0.8)",
+      "dividerColor": "rgba(110, 231, 183, 0.8)",
+      "dotColor": "bg-emerald-400",
+      "animation": ""
+    },
+    {
+      "id": "tournee_fin",
+      "icon": "fa-flag-checkered",
+      "iconColor": "text-teal-200",
+      "title": "Tournée terminée",
+      "desc": "Bravo pour ta tournée",
+      "subDesc": "Le résumé est dans Ma tournée",
+      "themeColors": [
+        "#99f6e4",
+        "#5eead4",
+        "#14b8a6",
+        "#0f766e"
+      ],
+      "beamColor": "rgba(153, 246, 228, 0.8)",
+      "dividerColor": "rgba(153, 246, 228, 0.8)",
+      "dotColor": "bg-teal-400",
+      "animation": ""
+    },
+    {
+      "id": "dernier_bus",
+      "icon": "fa-bus",
+      "iconColor": "text-sky-300",
+      "title": "Dernier bus dans 15 min",
+      "desc": "Palm Bus – arrêt Blanchisserie",
+      "subDesc": "Pars maintenant si tu dois le prendre",
+      "themeColors": [
+        "#7dd3fc",
+        "#38bdf8",
+        "#0ea5e9",
+        "#0369a1"
+      ],
+      "beamColor": "rgba(125, 211, 252, 0.8)",
+      "dividerColor": "rgba(125, 211, 252, 0.8)",
+      "dotColor": "bg-sky-400",
+      "animation": "bell-ring 1s ease-in-out infinite"
+    },
+    {
+      "id": "pluie",
+      "icon": "fa-cloud-rain",
+      "iconColor": "text-blue-200",
+      "title": "Pluie dans 15 minutes",
+      "desc": "Météo-France – Cannes",
+      "subDesc": "Rentre le linge et prends un parapluie",
+      "themeColors": [
+        "#bfdbfe",
+        "#93c5fd",
+        "#3b82f6",
+        "#1d4ed8"
+      ],
+      "beamColor": "rgba(191, 219, 254, 0.8)",
+      "dividerColor": "rgba(191, 219, 254, 0.8)",
+      "dotColor": "bg-blue-400",
+      "animation": "pulse 2.5s infinite"
+    },
+    {
+      "id": "quelquun_dehors",
+      "icon": "fa-person-walking",
+      "iconColor": "text-violet-300",
+      "title": "Quelqu'un dehors",
+      "desc": "Caméra extérieure",
+      "subDesc": "Une personne a été détectée",
+      "themeColors": [
+        "#c4b5fd",
+        "#a78bfa",
+        "#8b5cf6",
+        "#6d28d9"
+      ],
+      "beamColor": "rgba(196, 181, 253, 0.8)",
+      "dividerColor": "rgba(196, 181, 253, 0.8)",
+      "dotColor": "bg-violet-400",
+      "animation": "pulse 1s infinite"
+    },
+    {
+      "id": "filtre_fontaine",
+      "icon": "fa-filter",
+      "iconColor": "text-cyan-200",
+      "title": "Filtre de la fontaine à changer",
+      "desc": "Fontaine à eau des animaux",
+      "subDesc": "Le filtre arrive en fin de vie",
+      "themeColors": [
+        "#a5f3fc",
+        "#67e8f9",
+        "#22d3ee",
+        "#0e7490"
+      ],
+      "beamColor": "rgba(165, 243, 252, 0.8)",
+      "dividerColor": "rgba(165, 243, 252, 0.8)",
+      "dotColor": "bg-cyan-400",
+      "animation": ""
     }
   ]
 }
