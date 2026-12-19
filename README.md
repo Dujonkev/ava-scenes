@@ -113,3 +113,5 @@ Pour ajouter une scène, copie un bloc existant, change l'`id` et les textes, pu
 ## 📄 À propos
 
 Scènes personnelles, partagées à titre d'exemple. Ava Pro est un projet de [knoop7](https://github.com/knoop7/Ava-Pro), sans lien avec ce dépôt.
+
+Sous licence [MIT](LICENSE).
