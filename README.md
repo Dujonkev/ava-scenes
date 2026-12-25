@@ -13,6 +13,12 @@
 
 [Ava Pro](https://github.com/knoop7/Ava-Pro) est une appli Android qui se connecte à Home Assistant (via l'API ESPHome) et affiche des notifications en plein écran. Ce dépôt contient le fichier [`scenes_ava.json`](scenes_ava.json) avec mes propres scènes, traduites en français et adaptées à ma maison.
 
+## 👀 Aperçu
+
+<p align="center"><img src="apercu.png" alt="Aperçu de huit scènes : fumée, interphone, pluie, porte ouverte, bonne nuit, Django sorti, vigilance météo, scooter chargé" width="720"></p>
+
+Ce rendu est dessiné avec les couleurs, les icônes et les textes du fichier de scènes. La mise en page exacte dans Ava Pro peut différer un peu.
+
 ## 📋 Scènes disponibles
 
 | Identifiant | Titre | Texte | Animation |
