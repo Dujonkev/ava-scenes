@@ -431,6 +431,222 @@
       "dividerColor": "rgba(165, 243, 252, 0.8)",
       "dotColor": "bg-cyan-400",
       "animation": ""
+    },
+    {
+      "id": "frigo_chaud",
+      "icon": "fa-temperature-arrow-up",
+      "iconColor": "text-red-300",
+      "title": "Frigo trop chaud",
+      "desc": "La température monte dans le frigo",
+      "subDesc": "Vérifie que la porte est bien fermée",
+      "themeColors": [
+        "#fca5a5",
+        "#ef4444",
+        "#dc2626",
+        "#991b1b"
+      ],
+      "beamColor": "rgba(252, 165, 165, 0.8)",
+      "dividerColor": "rgba(252, 165, 165, 0.8)",
+      "dotColor": "bg-red-400",
+      "animation": "pulse 1s infinite"
+    },
+    {
+      "id": "frigo_gel",
+      "icon": "fa-snowflake",
+      "iconColor": "text-sky-300",
+      "title": "Le frigo risque de geler",
+      "desc": "Température trop basse",
+      "subDesc": "Baisse un peu le thermostat",
+      "themeColors": [
+        "#bae6fd",
+        "#7dd3fc",
+        "#38bdf8",
+        "#0369a1"
+      ],
+      "beamColor": "rgba(186, 230, 253, 0.8)",
+      "dividerColor": "rgba(186, 230, 253, 0.8)",
+      "dotColor": "bg-sky-400",
+      "animation": "pulse 2s infinite"
+    },
+    {
+      "id": "internet_coupe",
+      "icon": "fa-globe",
+      "iconColor": "text-rose-300",
+      "title": "Internet est coupé",
+      "desc": "SFR Box – connexion perdue",
+      "subDesc": "La maison continue de fonctionner en local",
+      "themeColors": [
+        "#fda4af",
+        "#fb7185",
+        "#e11d48",
+        "#9f1239"
+      ],
+      "beamColor": "rgba(253, 164, 175, 0.8)",
+      "dividerColor": "rgba(253, 164, 175, 0.8)",
+      "dotColor": "bg-rose-400",
+      "animation": "pulse 1.5s infinite"
+    },
+    {
+      "id": "internet_retabli",
+      "icon": "fa-wifi",
+      "iconColor": "text-green-300",
+      "title": "Internet est revenu",
+      "desc": "SFR Box – connexion rétablie",
+      "subDesc": "Tout est rentré dans l'ordre",
+      "themeColors": [
+        "#86efac",
+        "#4ade80",
+        "#16a34a",
+        "#166534"
+      ],
+      "beamColor": "rgba(134, 239, 172, 0.8)",
+      "dividerColor": "rgba(134, 239, 172, 0.8)",
+      "dotColor": "bg-green-400",
+      "animation": ""
+    },
+    {
+      "id": "nouvel_appareil",
+      "icon": "fa-network-wired",
+      "iconColor": "text-indigo-300",
+      "title": "Nouvel appareil sur le Wi-Fi",
+      "desc": "SFR Box – appareil jamais vu",
+      "subDesc": "Vérifie que tu le connais",
+      "themeColors": [
+        "#c7d2fe",
+        "#a5b4fc",
+        "#6366f1",
+        "#3730a3"
+      ],
+      "beamColor": "rgba(199, 210, 254, 0.8)",
+      "dividerColor": "rgba(199, 210, 254, 0.8)",
+      "dotColor": "bg-indigo-400",
+      "animation": "bell-ring 1s ease-in-out infinite"
+    },
+    {
+      "id": "entretien_deux_roues",
+      "icon": "fa-screwdriver-wrench",
+      "iconColor": "text-orange-300",
+      "title": "Entretien à prévoir",
+      "desc": "Carnet deux-roues",
+      "subDesc": "Une échéance arrive pour un de tes deux-roues",
+      "themeColors": [
+        "#fed7aa",
+        "#fdba74",
+        "#f97316",
+        "#9a3412"
+      ],
+      "beamColor": "rgba(254, 215, 170, 0.8)",
+      "dividerColor": "rgba(254, 215, 170, 0.8)",
+      "dotColor": "bg-orange-400",
+      "animation": ""
+    },
+    {
+      "id": "pneus_a_verifier",
+      "icon": "fa-gauge-high",
+      "iconColor": "text-yellow-300",
+      "title": "Pneus à vérifier",
+      "desc": "Carnet deux-roues – pression",
+      "subDesc": "Contrôle la pression avant de partir",
+      "themeColors": [
+        "#fef08a",
+        "#facc15",
+        "#ca8a04",
+        "#854d0e"
+      ],
+      "beamColor": "rgba(254, 240, 138, 0.8)",
+      "dividerColor": "rgba(254, 240, 138, 0.8)",
+      "dotColor": "bg-yellow-400",
+      "animation": "pulse 1.5s infinite"
+    },
+    {
+      "id": "bus_perturbe",
+      "icon": "fa-triangle-exclamation",
+      "iconColor": "text-amber-300",
+      "title": "Perturbation sur ton bus",
+      "desc": "Palm Bus – tes arrêts",
+      "subDesc": "Regarde les horaires avant de partir",
+      "themeColors": [
+        "#fde68a",
+        "#fbbf24",
+        "#d97706",
+        "#92400e"
+      ],
+      "beamColor": "rgba(253, 230, 138, 0.8)",
+      "dividerColor": "rgba(253, 230, 138, 0.8)",
+      "dotColor": "bg-amber-400",
+      "animation": "pulse 1.5s infinite"
+    },
+    {
+      "id": "soin_animaux",
+      "icon": "fa-syringe",
+      "iconColor": "text-fuchsia-300",
+      "title": "Soin en retard",
+      "desc": "Laya et Nayou",
+      "subDesc": "Le détail est dans Pet Manager",
+      "themeColors": [
+        "#f5d0fe",
+        "#e879f9",
+        "#c026d3",
+        "#86198f"
+      ],
+      "beamColor": "rgba(245, 208, 254, 0.8)",
+      "dividerColor": "rgba(245, 208, 254, 0.8)",
+      "dotColor": "bg-fuchsia-400",
+      "animation": "pulse 2s infinite"
+    },
+    {
+      "id": "pile_faible",
+      "icon": "fa-battery-empty",
+      "iconColor": "text-red-300",
+      "title": "Pile à remplacer",
+      "desc": "Un capteur de la maison est presque vide",
+      "subDesc": "Change sa pile avant qu'il s'arrête",
+      "themeColors": [
+        "#fecaca",
+        "#f87171",
+        "#dc2626",
+        "#7f1d1d"
+      ],
+      "beamColor": "rgba(254, 202, 202, 0.8)",
+      "dividerColor": "rgba(254, 202, 202, 0.8)",
+      "dotColor": "bg-red-400",
+      "animation": "pulse 2s infinite"
+    },
+    {
+      "id": "uv_forts",
+      "icon": "fa-umbrella-beach",
+      "iconColor": "text-orange-300",
+      "title": "UV très forts",
+      "desc": "Indice UV de 6 ou plus",
+      "subDesc": "Mets de la crème et une casquette",
+      "themeColors": [
+        "#fde68a",
+        "#fb923c",
+        "#ea580c",
+        "#9a3412"
+      ],
+      "beamColor": "rgba(253, 230, 138, 0.8)",
+      "dividerColor": "rgba(253, 230, 138, 0.8)",
+      "dotColor": "bg-orange-400",
+      "animation": "pulse 3s infinite"
+    },
+    {
+      "id": "bonne_annee",
+      "icon": "fa-champagne-glasses",
+      "iconColor": "text-yellow-300",
+      "title": "Bonne année !",
+      "desc": "Une très belle année à toute la maison",
+      "subDesc": "Et des caresses à Django, Laya et Nayou",
+      "themeColors": [
+        "#fde047",
+        "#f59e0b",
+        "#a855f7",
+        "#6b21a8"
+      ],
+      "beamColor": "rgba(253, 224, 71, 0.8)",
+      "dividerColor": "rgba(253, 224, 71, 0.8)",
+      "dotColor": "bg-yellow-400",
+      "animation": "pulse 2s infinite"
     }
   ]
 }

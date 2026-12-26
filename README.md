@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/scènes-24-41BDF5" alt="24 scènes">
+  <img src="https://img.shields.io/badge/scènes-36-41BDF5" alt="36 scènes">
   <img src="https://img.shields.io/badge/langue-français-blue" alt="En français">
   <a href="https://github.com/knoop7/Ava-Pro"><img src="https://img.shields.io/badge/pour-Ava%20Pro-8A2BE2" alt="Pour Ava Pro"></a>
 </p>
@@ -47,6 +47,18 @@ Ce rendu est dessiné avec les couleurs, les icônes et les textes du fichier de
 | `pluie` | Pluie dans 15 minutes | Météo-France – Cannes — Rentre le linge et prends un parapluie | `pulse` |
 | `quelquun_dehors` | Quelqu'un dehors | Caméra extérieure — Une personne a été détectée | `pulse` |
 | `filtre_fontaine` | Filtre de la fontaine à changer | Fontaine à eau des animaux — Le filtre arrive en fin de vie | aucune |
+| `frigo_chaud` | Frigo trop chaud | La température monte dans le frigo — Vérifie que la porte est bien fermée | `pulse` |
+| `frigo_gel` | Le frigo risque de geler | Température trop basse — Baisse un peu le thermostat | `pulse` |
+| `internet_coupe` | Internet est coupé | SFR Box – connexion perdue — La maison continue de fonctionner en local | `pulse` |
+| `internet_retabli` | Internet est revenu | SFR Box – connexion rétablie — Tout est rentré dans l'ordre | aucune |
+| `nouvel_appareil` | Nouvel appareil sur le Wi-Fi | SFR Box – appareil jamais vu — Vérifie que tu le connais | `bell-ring` |
+| `entretien_deux_roues` | Entretien à prévoir | Carnet deux-roues — Une échéance arrive pour un de tes deux-roues | aucune |
+| `pneus_a_verifier` | Pneus à vérifier | Carnet deux-roues – pression — Contrôle la pression avant de partir | `pulse` |
+| `bus_perturbe` | Perturbation sur ton bus | Palm Bus – tes arrêts — Regarde les horaires avant de partir | `pulse` |
+| `soin_animaux` | Soin en retard | Laya et Nayou — Le détail est dans Pet Manager | `pulse` |
+| `pile_faible` | Pile à remplacer | Un capteur de la maison est presque vide — Change sa pile avant qu'il s'arrête | `pulse` |
+| `uv_forts` | UV très forts | Indice UV de 6 ou plus — Mets de la crème et une casquette | `pulse` |
+| `bonne_annee` | Bonne année ! | Une très belle année à toute la maison — Et des caresses à Django, Laya et Nayou | `pulse` |
 
 ## 📥 Installation dans Ava Pro
 
@@ -57,7 +69,7 @@ Ce rendu est dessiné avec les couleurs, les icônes et les textes du fichier de
    https://raw.githubusercontent.com/Dujonkev/ava-scenes/main/scenes_ava.json
    ```
 
-3. Appuie sur **OK** : la ligne doit afficher **« 24 scènes chargées »**.
+3. Appuie sur **OK** : la ligne doit afficher **« 36 scènes chargées »**.
 4. Dans Home Assistant, **recharge l'appareil Ava** (Paramètres → Appareils et services → ESPHome → ⋮ → Recharger) pour que la liste déroulante des scènes se mette à jour.
 
 > ⚠️ Ne touche pas à **« Config de scène personnalisée »** juste en dessous : son tutoriel remet l'adresse des scènes d'exemple de l'auteur d'Ava.
