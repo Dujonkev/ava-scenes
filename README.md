@@ -9,6 +9,9 @@
   <img src="https://img.shields.io/badge/scènes-36-41BDF5" alt="36 scènes">
   <img src="https://img.shields.io/badge/langue-français-blue" alt="En français">
   <a href="https://github.com/knoop7/Ava-Pro"><img src="https://img.shields.io/badge/pour-Ava%20Pro-8A2BE2" alt="Pour Ava Pro"></a>
+  <a href="https://github.com/Dujonkev/ava-scenes/actions/workflows/validate.yaml"><img src="https://github.com/Dujonkev/ava-scenes/actions/workflows/validate.yaml/badge.svg" alt="Validation"></a>
+  <a href="https://forum.hacf.fr/t/86969"><img src="https://img.shields.io/badge/forum-HACF-18BCF2" alt="Sujet sur le forum HACF"></a>
+  <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20caf%C3%A9-FF813F?logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
 </p>
 
 [Ava Pro](https://github.com/knoop7/Ava-Pro) est une appli Android qui se connecte à Home Assistant (via l'API ESPHome) et affiche des notifications en plein écran. Ce dépôt contient le fichier [`scenes_ava.json`](scenes_ava.json) avec mes propres scènes, traduites en français et adaptées à ma maison.
